@@ -1,6 +1,6 @@
 # Healthcare Operations & Patient Analytics
 
-![Healthcare Dashboard](Hospital Data.png)
+![Healthcare Dashboard](HospitalData.png)
 
 ## Project Overview
 Since production-level clinical and hospital data is highly confidential, I designed and simulated a real-world messy dataset with 3,200 patient records inside Google BigQuery. This project demonstrates an end-to-end analytics pipeline—handling clinical data quality anomalies, engineering patient length of stay metrics, and deploying an executive operational dashboard.
